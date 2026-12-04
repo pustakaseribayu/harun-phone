@@ -20,45 +20,45 @@ PSB_IG("harun", {
   user: {
     "handle": "harunila_",
     "name": "Harun",
-    "pic": "",
+    "pic": "https://images.pexels.com/photos/12302690/pexels-photo-12302690.jpeg?auto=compress&cs=tinysrgb&w=400",
     "pic_idea": "Gambar langit biru / gambar makanan / gambar kereta / gambar random",
     "bio": "I’m a chef now 🧑‍🍳\nFighter and Survivor 💪",
     "followers": 402,
     "following": 156,
     "highlights": [   // the circles under the bio
       {"title": "Ibu 👮 Baba 🧑‍💻", "cover": "", "frames": [
-        {"text": "", "img": "", "idea": "Gambar Harun dengan Ibu & Baba spend time"},
-        {"text": "", "img": "", "idea": "Gambar zoo / taman"},
-        {"text": "", "img": "", "idea": "Gambar duit raya"},
-        {"text": "", "img": "", "idea": "Gambar salam-salam"},
+        {"text": "", "img": "https://images.pexels.com/photos/8121675/pexels-photo-8121675.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar Harun dengan Ibu & Baba spend time"},
+        {"text": "", "img": "https://images.pexels.com/photos/5813807/pexels-photo-5813807.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar zoo / taman"},
+        {"text": "", "img": "https://images.pexels.com/photos/26180636/pexels-photo-26180636.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar duit raya"},
+        {"text": "", "img": "https://images.pexels.com/photos/29899929/pexels-photo-29899929.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar salam-salam"},
       ]},
       {"title": "Adik", "cover": "", "frames": [
-        {"text": "Besar dah budak sorang ni", "img": "", "idea": "Gambar rangkul bahu"},
-        {"text": "", "img": "", "idea": "Gambar uni (ikut Anggun hantar Bulan)"},
-        {"text": "", "img": "", "idea": "Gambar bulan di langit"},
-        {"text": "", "img": "", "idea": "Gambar chat Harun dengan Bulan"},
+        {"text": "Besar dah budak sorang ni", "img": "https://images.pexels.com/photos/18478256/pexels-photo-18478256.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar rangkul bahu"},
+        {"text": "", "img": "https://images.pexels.com/photos/31496257/pexels-photo-31496257.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar uni (ikut Anggun hantar Bulan)"},
+        {"text": "", "img": "https://images.pexels.com/photos/19261525/pexels-photo-19261525.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar bulan di langit"},
+        {"text": "", "img": "https://images.pexels.com/photos/6930438/pexels-photo-6930438.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar chat Harun dengan Bulan"},
       ]},
       {"title": "My car", "cover": "", "frames": [
-        {"text": "Ambil kunci", "img": "", "idea": "Gambar kereta"},
-        {"text": "Bulan excited betul", "img": "", "idea": "Gambar stereng / dalam kereta / bulan di tingkap"},
-        {"text": "", "img": "", "idea": "Gambar barang-barang di seat sebelah"},
+        {"text": "Ambil kunci", "img": "https://images.pexels.com/photos/30936508/pexels-photo-30936508.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar kereta"},
+        {"text": "Bulan excited betul", "img": "https://images.pexels.com/photos/31590204/pexels-photo-31590204.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar stereng / dalam kereta / bulan di tingkap"},
+        {"text": "", "img": "https://images.pexels.com/photos/9381777/pexels-photo-9381777.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar barang-barang di seat sebelah"},
       ]},
       {"title": "Chef in Action", "cover": "", "frames": [
-        {"text": "", "img": "", "idea": "Gambar makanan yang Harun masak (bekal, restoran, masak sendiri)"},
+        {"text": "", "img": "https://images.pexels.com/photos/37339493/pexels-photo-37339493.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar makanan yang Harun masak (bekal, restoran, masak sendiri)"},
       ]},
     ]
   },
 
   // ---------- STORIES (the ring around the profile picture) ----------
   stories: [
-    {"text": "Full house harini", "img": "", "idea": "Gambar order / topi chef / apron / masakan banyak", "time": "7h"},
-    {"text": "FINALLY HABIS SHIFT", "img": "", "idea": "Gambar tangan di stereng / dalam kereta waktu malam", "time": "1h"},
+    {"text": "Full house harini", "img": "https://images.pexels.com/photos/37539842/pexels-photo-37539842.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar order / topi chef / apron / masakan banyak", "time": "7h"},
+    {"text": "FINALLY HABIS SHIFT", "img": "https://images.pexels.com/photos/5962471/pexels-photo-5962471.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar tangan di stereng / dalam kereta waktu malam", "time": "1h"},
   ],
 
   // ---------- POSTS (newest first) ----------
   posts: [
     {
-      "img": "",   "idea": "Gambar buku lusuh warna biru nila",
+      "img": "https://images.pexels.com/photos/17406787/pexels-photo-17406787.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar buku lusuh warna biru nila",
       "caption": "📘🩵",
       "time": "3 days ago",
       "likes": ["nuha"], "extra": 87,
@@ -68,7 +68,7 @@ PSB_IG("harun", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar mereka berenam spend time (dinner, picnic, arked, kuliah…)",
+      "img": "https://images.pexels.com/photos/41063412/pexels-photo-41063412.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar mereka berenam spend time (dinner, picnic, arked, kuliah…)",
       "caption": "Rindu",
       "time": "2 weeks ago",
       "likes": ["atul"], "extra": 105,
@@ -80,7 +80,7 @@ PSB_IG("harun", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar kereta baru Harun",
+      "img": "https://images.pexels.com/photos/11234774/pexels-photo-11234774.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar kereta baru Harun",
       "caption": "Aku punya 🚘",
       "time": "4 weeks ago",
       "likes": ["anggun"], "extra": 99,
@@ -93,7 +93,7 @@ PSB_IG("harun", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar makanan",
+      "img": "https://images.pexels.com/photos/8892598/pexels-photo-8892598.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar makanan",
       "caption": "POV: Your future husband is a chef",
       "time": "2 months ago",
       "likes": ["nuha"], "extra": 222,
