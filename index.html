@@ -210,6 +210,7 @@ button:focus-visible{outline:2px solid #7A86C8; outline-offset:2px; border-radiu
 .viewer .img.has{aspect-ratio:auto; height:70%}
 .viewer .img.has img{object-fit:contain; background:#000}
 .wall-img{position:absolute; inset:0; z-index:3; background:#000}
+.wall-img::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,.08) 38%, rgba(0,0,0,0) 60%, rgba(0,0,0,.22) 100%)}
 .bubble.pic{position:relative; width:210px; height:260px; padding:0; overflow:hidden; background:var(--bubble); display:block}
 .bubble.pic .missing{position:absolute; inset:0; display:grid; place-items:center; font-size:30px; opacity:.4}
 .bubble.pic img{z-index:1}
@@ -717,7 +718,7 @@ const OWNER = "harun";
 const PASSCODE = "0162";
 const PASSCODE_HINT = "Hint: the night Bayu wrote about me.";
 const STORY_TODAY = "2026-09-08";   // the phone's "today" (year-month-day): sets the lock screen date and Calendar
-const WALLPAPER = "";   // e.g. "pics/wallpaper.jpg"  (leave empty for the book-spine wallpaper)
+const WALLPAPER = "wallpaper.jpg";   // e.g. "pics/wallpaper.jpg"  (leave empty for the book-spine wallpaper)
 
 // Contacts. "hidden": true = appears in chats but not in the Contacts list
 const PEOPLE = {
@@ -1485,6 +1486,11 @@ const MUSIC = {
    "title": "Lalayo",
    "artist": "Cup of Joe",
    "youtube": "https://www.youtube.com/watch?v=R5NvVtBkUCg"
+  },
+  {
+   "title": "serena joy",
+   "artist": "Olivia Rodrigo",
+   "youtube": "https://www.youtube.com/watch?v=NI0rodDL-U8"
   }
  ]
 };
