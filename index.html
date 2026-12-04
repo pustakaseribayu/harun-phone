@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Telefon Jebat</title>
+<title>Telefon Harun</title>
 <style>
 :root{
   --page:#d8d3e2; --surface:#ffffff; --surface2:#f2f2f7; --text:#111114; --muted:#8a8a93;
@@ -1521,7 +1521,8 @@ $("#spines").innerHTML = ["anggun","jebat","harun","nuha","atul","bulan"]
   .map((id,i) => id === OWNER
     ? `<div class="spine" style="background:${P(id).color};height:100%;box-shadow:inset -6px 0 0 rgba(0,0,0,.18),0 0 22px ${P(id).color}"></div>`
     : `<div class="spine" style="background:${P(id).color};height:${heights[i]}%"></div>`).join("");
-if (WALLPAPER) $(".wall").insertAdjacentHTML("afterbegin", `<span class="wall-img">${pic(WALLPAPER)}</span>`);
+if (WALLPAPER){ $(".wall").insertAdjacentHTML("afterbegin", `<span class="wall-img">${pic(WALLPAPER)}</span>`);
+  const wi = $(".wall-img img"); if (wi) wi.onerror = () => { const s = $(".wall-img"); if (s) s.remove(); }; }   // picture missing: fall back to the book-spine wallpaper
 
 // clock
 function tick(){
